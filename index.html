@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill Richard Otemba - Software Engineer & Digital Portfolio</title>
+    <meta name="description" content="Official personal website of Bill Richard Otemba. Explore his journey from childhood, academic achievements, coding skills, and future aspirations in Software Engineering, AI, and IoT.">
+
+    <style>
+        /* General Reset and Typography */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        /* Background for THIS page (index.html) - app4.jpeg */
+        .homepage-background {
+            background-image: url('app4.jpeg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-color: #0a192f; /* Dark fallback */
+        }
+
+        /* --- ENHANCED Header and Navigation (Consistent Styling) --- */
+        header {
+            background-color: #004d99; /* Deeper blue for sophistication */
+            color: white;
+            padding: 25px 50px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Spacing and style for the main title */
+        header h1 {
+            font-size: 2.2em;
+            margin-bottom: 15px; 
+            letter-spacing: 1px; /* Subtle spacing in words (appealing) */
+            text-transform: uppercase;
+            font-weight: 300; 
+        }
+
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 25px; /* INCREASED horizontal spacing between links */
+            font-weight: 500;
+            padding: 8px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s, color 0.3s;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: #007BFF; /* Background highlight on hover */
+            color: white;
+            text-shadow: none;
+        }
+        /* End of Enhanced Header and Navigation */
+
+        /* --- Main Content Layout --- */
+        main {
+            max-width: 800px; /* Consistent width */
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Section styles for readability over background image and modern look */
+        section {
+            background-color: rgba(255, 255, 255, 0.95); /* High opacity white */
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 12px; /* Smoother, modern corners */
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #007BFF; /* Accent color border */
+        }
+
+        h2 {
+            color: #007BFF;
+            border-bottom: 2px solid #007BFF;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            font-size: 1.8em;
+        }
+        
+        ul {
+            list-style: disc;
+            margin-left: 20px;
+            padding-left: 0;
+            line-height: 1.6;
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #343a40; /* Darker, sleek footer */
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body class="homepage-background"> 
+    <header>
+        <h1>Bill Richard Otemba - Digital Portfolio</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="childhood.html">Childhood</a>
+            <a href="education.html">Education</a>
+            <a href="skills.html">Skills</a>
+            <a href="aspirations.html">Future</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="introduction">
+            <h2>👋 Welcome to My World</h2>
+            <p>I am **Bill Richard Otemba**, an aspiring **Software Engineer** driven by a deep passion for creation and problem-solving. While I identify as an **introvert**, I channel my focus and creativity into building robust digital experiences.</p>
+            
+            <p>This website serves as a narrative of my life—from formative childhood experiences and academic pursuits to the technical skills and ambitious goals that define my path today.</p>
+        </section>
+
+        <section id="interests">
+            <h2>💡 Interests & Passions</h2>
+            <p>My world is balanced between the digital command line and the physical playing field:</p>
+            <ul>
+                <li>**Code Architect:** I love **coding** and the entire process of **building websites and mobile applications**. I enjoy turning complex ideas into functional, elegant user experiences.</li>
+                <li>**The Beautiful Game:** I am a passionate **footballer**, valuing the teamwork, discipline, and strategic thinking the sport requires.</li>
+                <li>**Pro Gamer:** I thrive in competitive gaming environments, particularly **FIFA** and **Mortal Kombat**, which sharpen my quick decision-making and focus.</li>
+            </ul>
+        </section>
+
+        <section id="goals">
+            <h2>🚀 My Professional Goals</h2>
+            <p>My future is centered around technical innovation and impact:</p>
+            
+            <p>My core ambition is to become a top-tier **Software Engineer**. My goal is not just to code, but to engineer applications with the scalability and social reach of platforms like **Instagram**—creating tools that genuinely connect and serve millions of users.</p>
+
+            <p>I am actively preparing to venture into **AI creation, Internet of Things (IoT), and Robotics**, viewing them as the inevitable future of technology and the perfect playground for my engineering skills.</p>
+        </section>
+        
+        <section id="quick-links">
+            <h2>Explore My Journey</h2>
+            <p>Use the links below to dive into different chapters of my story:</p>
+            <ul>
+                <li><a href="education.html">Academic Milestones</a>: See my high-performing primary school days and current university path.</li>
+                <li><a href="skills.html">Talents & Technical Stack</a>: Review my coding skills, football talent, and hobbies like pro gaming and cooking.</li>
+                <li><a href="aspirations.html">Future Vision</a>: Learn about my plans in AI and IoT.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Bill Richard Otemba. Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

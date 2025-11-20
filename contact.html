@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill Otemba - Contact</title>
+
+    <style>
+        /* General Reset and Typography */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        /* Background for THIS page (contact.html) - app2.jpeg */
+        .contact-background {
+            background-image: url('app2.jpeg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-color: #fce4ec; 
+        }
+
+        /* --- ENHANCED Header and Navigation --- */
+        header {
+            background-color: #004d99; /* Deeper blue for sophistication */
+            color: white;
+            padding: 25px 50px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Spacing and style for the main title */
+        header h1 {
+            font-size: 2.2em;
+            margin-bottom: 15px; 
+            letter-spacing: 1px; /* Subtle spacing in words (appealing) */
+            text-transform: uppercase;
+            font-weight: 300; 
+        }
+
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 25px; /* INCREASED horizontal spacing between links */
+            font-weight: 500;
+            padding: 8px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s, color 0.3s;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: #007BFF; /* Background highlight on hover */
+            color: white;
+            text-shadow: none;
+        }
+        /* End of Enhanced Header and Navigation */
+
+        /* --- Main Content Layout --- */
+        main {
+            max-width: 800px; 
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Section styles for readability over background image */
+        section {
+            background-color: rgba(255, 255, 255, 0.95); /* High opacity white */
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #007BFF; /* Accent color border */
+        }
+
+        h2 {
+            color: #007BFF;
+            border-bottom: 2px solid #007BFF;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            font-size: 1.8em;
+        }
+        
+        /* --- Contact Item Styles (Enhanced) --- */
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+            padding: 5px 0;
+            border-bottom: 1px dotted #ddd;
+        }
+        .contact-item strong {
+            min-width: 130px;
+            color: #0056b3;
+            font-weight: 600;
+        }
+        .contact-item a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .contact-item a:hover {
+            color: #FF5722;
+            text-decoration: underline;
+        }
+
+        /* --- Form Styles (Professional Look) --- */
+        #contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #444;
+        }
+        #contact-form input[type="text"],
+        #contact-form input[type="email"],
+        #contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        #contact-form input:focus,
+        #contact-form textarea:focus {
+            border-color: #007BFF;
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+            outline: none;
+        }
+        #contact-form textarea {
+            resize: vertical;
+        }
+        
+        /* Submit Button Styling */
+        #contact-form button {
+            background-color: #007BFF;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+        #contact-form button:hover {
+            background-color: #0056b3;
+            transform: translateY(-1px);
+        }
+        
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #343a40;
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body class="contact-background">
+    <header>
+        <h1>Bill Richard Otemba - Digital Portfolio</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="childhood.html">Childhood</a>
+            <a href="education.html">Education</a>
+            <a href="skills.html">Skills</a>
+            <a href="aspirations.html">Future</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contact-details">
+            <h2>📧 Direct Contact Details</h2>
+            <div class="contact-item">
+                <strong>Email:</strong> 
+                <a href="mailto:otembabillrichards@gmail.com">otembabillrichards@gmail.com</a>
+            </div>
+            <div class="contact-item">
+                <strong>Phone:</strong> 
+                <a href="tel:0770513612">0770513612</a>
+            </div>
+            <div class="contact-item">
+                <strong>GitHub:</strong>
+                <a href="https://github.com/BillRichardOtemba" target="_blank">BillRichardOtemba (Code Portfolio)</a>
+            </div>
+        </section>
+
+        <section id="social-media">
+            <h2>🔗 Connect on Social Media</h2>
+            <div class="contact-item">
+                <strong>Instagram:</strong> 
+                <a href="https://instagram.com/billclint" target="_blank">@billclint</a>
+            </div>
+            <p>Connect with me to follow my personal and professional updates!</p>
+        </section>
+
+        <section id="contact-form">
+            <h2>💬 Send Me a Message</h2>
+            <p>I look forward to connecting with you. Please use the form below for inquiries.</p>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                
+                <button type="submit">Send Message</button>
+            </form>
+            <p style="font-size:0.9em; margin-top: 15px; color: #666;">*Note: This form has client-side validation provided by `script.js`.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Bill Richard Otemba. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
